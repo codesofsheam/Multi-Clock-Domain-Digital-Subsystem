@@ -1,0 +1,1004 @@
+Updating ideal nets and annotations...
+Clock tree spec update: Ideal nets, transition and delay annotations were updated to match active timing constraints.
+Updating ideal nets and annotations done. (took cpu=0:00:00.0 real=0:00:00.0)
+No differences between SDC and CTS ideal net status found.
+Clock tree timing engine global stage delay update for slow_worst:setup.early...
+Clock tree timing engine global stage delay update for slow_worst:setup.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for slow_worst:setup.late...
+Clock tree timing engine global stage delay update for slow_worst:setup.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for fast_best:hold.early...
+Clock tree timing engine global stage delay update for fast_best:hold.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for fast_best:hold.late...
+Clock tree timing engine global stage delay update for fast_best:hold.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+
+Skew Group Structure:
+=====================
+
+------------------------------------------------------------------------------------------------
+Skew Group                                   Sources    Constrained Sinks    Unconstrained Sinks
+------------------------------------------------------------------------------------------------
+REF_CLK/two_nano                                1              201                    0
+UART_CLK/two_nano                               1               64                    1
+_clock_gen_REF_CLK_Latch_Out_reg/two_nano       1                5                    0
+_clock_gen_UART_CLK_div_clk_reg/two_nano        1                5                    0
+------------------------------------------------------------------------------------------------
+
+Skew Group Summary:
+===================
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Timing Corner             Skew Group                                   ID Target    Min ID    Max ID    Avg ID    Std.Dev. ID    Skew Target Type    Skew Target    Skew     Skew window occupancy
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+slow_worst:setup.early    REF_CLK/two_nano                                 -        0.205     0.225     0.217        0.004       ignored                  -         0.020              -
+                          UART_CLK/two_nano                                -        0.402     0.472     0.440        0.030       ignored                  -         0.070              -
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano        -        0.000     0.047     0.037        0.021       ignored                  -         0.047              -
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano         -        0.058     0.131     0.114        0.032       ignored                  -         0.073              -
+slow_worst:setup.late     REF_CLK/two_nano                             none         0.206     0.225     0.218        0.004       auto computed        0.076         0.019    100% {0.206, 0.225}
+                          UART_CLK/two_nano                            none         0.404     0.479     0.444        0.033       auto computed        0.076         0.076    100% {0.404, 0.479}
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano    none         0.000     0.047     0.038        0.021       auto computed        0.076         0.047    100% {0.000, 0.047}
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano     none         0.058     0.131     0.114        0.032       auto computed        0.076         0.073    100% {0.058, 0.131}
+fast_best:hold.early      REF_CLK/two_nano                                 -        0.062     0.070     0.066        0.002       ignored                  -         0.009              -
+                          UART_CLK/two_nano                                -        0.118     0.136     0.130        0.007       ignored                  -         0.019              -
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano        -        0.000     0.017     0.013        0.007       ignored                  -         0.017              -
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano         -        0.020     0.039     0.035        0.008       ignored                  -         0.019              -
+fast_best:hold.late       REF_CLK/two_nano                                 -        0.062     0.072     0.067        0.002       ignored                  -         0.010              -
+                          UART_CLK/two_nano                                -        0.118     0.140     0.132        0.008       ignored                  -         0.021              -
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano        -        0.000     0.017     0.014        0.007       ignored                  -         0.017              -
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano         -        0.020     0.039     0.035        0.008       ignored                  -         0.019              -
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+* - indicates that target was not met.
+
+Skew Group Min/Max path pins:
+=============================
+
+-----------------------------------------------------------------------------------------------------------
+Timing Corner             Skew Group                                   Min ID    PathID    Max ID    PathID
+-----------------------------------------------------------------------------------------------------------
+slow_worst:setup.early    REF_CLK/two_nano                             0.205        1      0.225        2
+-    min U0_ALU_OUT_VALID_reg/CK
+-    max U0_ALU_ALU_OUT_reg[0]/CK
+                          UART_CLK/two_nano                            0.402        9      0.472       10
+-    min U0_UART_U0_UART_RX_U0_data_sampling_sampled_bit_reg/CK
+-    max U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano    0.000       17      0.047       18
+-    min U0_CLK_GATE/Latch_Out_reg/GN
+-    max U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano     0.058       25      0.131       26
+-    min U0_ClkDiv/div_clk_reg/CK
+-    max U0_ClkDiv/count_reg[1]/CK
+slow_worst:setup.late     REF_CLK/two_nano                             0.206        3      0.225        4
+-    min U0_ALU_OUT_VALID_reg/CK
+-    max U0_ALU_ALU_OUT_reg[0]/CK
+                          UART_CLK/two_nano                            0.404       11      0.479       12
+-    min U0_UART_U0_UART_RX_U0_data_sampling_sampled_bit_reg/CK
+-    max U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano    0.000       19      0.047       20
+-    min U0_CLK_GATE/Latch_Out_reg/GN
+-    max U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano     0.058       27      0.131       28
+-    min U0_ClkDiv/div_clk_reg/CK
+-    max U0_ClkDiv/count_reg[1]/CK
+fast_best:hold.early      REF_CLK/two_nano                             0.062        5      0.070        6
+-    min U0_SYS_CTRL_U0_CTRL_RX_RF_ADDR_REG_reg[2]/CK
+-    max U0_ALU_ALU_OUT_reg[0]/CK
+                          UART_CLK/two_nano                            0.118       13      0.136       14
+-    min U0_UART_U0_UART_RX_U0_edge_bit_counter_bit_count_reg[0]/CK
+-    max U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano    0.000       21      0.017       22
+-    min U0_CLK_GATE/Latch_Out_reg/GN
+-    max U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano     0.020       29      0.039       30
+-    min U0_ClkDiv/div_clk_reg/CK
+-    max U0_ClkDiv/count_reg[1]/CK
+fast_best:hold.late       REF_CLK/two_nano                             0.062        7      0.072        8
+-    min U0_SYS_CTRL_U0_CTRL_RX_RF_ADDR_REG_reg[2]/CK
+-    max U0_ALU_ALU_OUT_reg[0]/CK
+                          UART_CLK/two_nano                            0.118       15      0.140       16
+-    min U0_UART_U0_UART_RX_U0_edge_bit_counter_bit_count_reg[0]/CK
+-    max U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+                          _clock_gen_REF_CLK_Latch_Out_reg/two_nano    0.000       23      0.017       24
+-    min U0_CLK_GATE/Latch_Out_reg/GN
+-    max U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+                          _clock_gen_UART_CLK_div_clk_reg/two_nano     0.020       31      0.039       32
+-    min U0_ClkDiv/div_clk_reg/CK
+-    max U0_ClkDiv/count_reg[1]/CK
+-----------------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, min clock_path:
+================================================================
+
+PathID    : 1
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_ALU_OUT_VALID_reg/CK
+Delay     : 0.205
+
+--------------------------------------------------------------------------------------------------
+Name  Lib cell      Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                           (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -------------------------------------------------------------------------------
+REF_CLK
+-     -             rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+CTS_idc_buf_00084/A
+-     CLKBUFX6LVT   rise   0.000   0.000   0.004  -      (52.900,76.095)   58.220   -       
+CTS_idc_buf_00084/Y
+-     CLKBUFX6LVT   rise   0.053   0.053   0.034  0.010  (52.350,76.105)    0.560     11    
+CTS_ccl_a_buf_00009/A
+-     BUFX2LVT      rise   0.000   0.053   0.034  -      (50.500,84.455)   10.200   -       
+CTS_ccl_a_buf_00009/Y
+-     BUFX2LVT      rise   0.070   0.123   0.033  0.003  (50.135,84.920)    0.830      2    
+U0_CLK_GATE/g17__2398/B
+-     CLKAND2X3LVT  rise   0.000   0.123   0.033  -      (70.100,91.295)   26.340   -       
+U0_CLK_GATE/g17__2398/Y
+-     CLKAND2X3LVT  rise   0.081   0.205   0.054  0.009  (71.425,91.775)    1.805     17    
+U0_ALU_OUT_VALID_reg/CK
+-     DFFRHQX1LVT   rise   0.000   0.205   0.054  -      (64.500,79.325)   19.375   -       
+--------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, max clock_path:
+================================================================
+
+PathID    : 2
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_ALU_ALU_OUT_reg[0]/CK
+Delay     : 0.225
+
+--------------------------------------------------------------------------------------------------
+Name  Lib cell      Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                           (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -------------------------------------------------------------------------------
+REF_CLK
+-     -             rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT    rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+U0_CLK_GATE/Latch_Out_reg/Q
+-     TLATNXLLVT    rise   0.140   0.140   0.029  0.001  (68.700,89.965)    1.380      1    
+U0_CLK_GATE/g17__2398/A
+-     CLKAND2X3LVT  rise   0.000   0.140   0.029  -      (70.100,91.105)    2.540   -       
+U0_CLK_GATE/g17__2398/Y
+-     CLKAND2X3LVT  rise   0.085   0.225   0.054  0.009  (71.425,91.775)    1.995     17    
+U0_ALU_ALU_OUT_reg[0]/CK
+-     DFFRHQX1LVT   rise   0.000   0.225   0.054  -      (66.100,81.035)   16.065   -       
+--------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, min clock_path:
+===============================================================
+
+PathID    : 3
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_ALU_OUT_VALID_reg/CK
+Delay     : 0.206
+
+--------------------------------------------------------------------------------------------------
+Name  Lib cell      Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                           (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -------------------------------------------------------------------------------
+REF_CLK
+-     -             rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+CTS_idc_buf_00084/A
+-     CLKBUFX6LVT   rise   0.000   0.000   0.004  -      (52.900,76.095)   58.220   -       
+CTS_idc_buf_00084/Y
+-     CLKBUFX6LVT   rise   0.053   0.053   0.034  0.010  (52.350,76.105)    0.560     11    
+CTS_ccl_a_buf_00009/A
+-     BUFX2LVT      rise   0.000   0.054   0.034  -      (50.500,84.455)   10.200   -       
+CTS_ccl_a_buf_00009/Y
+-     BUFX2LVT      rise   0.071   0.124   0.033  0.003  (50.135,84.920)    0.830      2    
+U0_CLK_GATE/g17__2398/B
+-     CLKAND2X3LVT  rise   0.000   0.124   0.033  -      (70.100,91.295)   26.340   -       
+U0_CLK_GATE/g17__2398/Y
+-     CLKAND2X3LVT  rise   0.082   0.206   0.055  0.009  (71.425,91.775)    1.805     17    
+U0_ALU_OUT_VALID_reg/CK
+-     DFFRHQX1LVT   rise   0.000   0.206   0.055  -      (64.500,79.325)   19.375   -       
+--------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, max clock_path:
+===============================================================
+
+PathID    : 4
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_ALU_ALU_OUT_reg[0]/CK
+Delay     : 0.225
+
+--------------------------------------------------------------------------------------------------
+Name  Lib cell      Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                           (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -------------------------------------------------------------------------------
+REF_CLK
+-     -             rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT    rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+U0_CLK_GATE/Latch_Out_reg/Q
+-     TLATNXLLVT    rise   0.140   0.140   0.029  0.001  (68.700,89.965)    1.380      1    
+U0_CLK_GATE/g17__2398/A
+-     CLKAND2X3LVT  rise   0.000   0.140   0.029  -      (70.100,91.105)    2.540   -       
+U0_CLK_GATE/g17__2398/Y
+-     CLKAND2X3LVT  rise   0.085   0.225   0.055  0.009  (71.425,91.775)    1.995     17    
+U0_ALU_ALU_OUT_reg[0]/CK
+-     DFFRHQX1LVT   rise   0.000   0.225   0.055  -      (66.100,81.035)   16.065   -       
+--------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, min clock_path:
+==============================================================
+
+PathID    : 5
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_SYS_CTRL_U0_CTRL_RX_RF_ADDR_REG_reg[2]/CK
+Delay     : 0.062
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+REF_CLK
+-     -               rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+CTS_idc_buf_00084/A
+-     CLKBUFX6LVT     rise   0.000   0.000   0.004  -      (52.900,76.095)   58.220   -       
+CTS_idc_buf_00084/Y
+-     CLKBUFX6LVT     rise   0.020   0.020   0.014  0.010  (52.350,76.105)    0.560     11    
+U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST2/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.020   0.014  -      (52.900,66.975)    9.680   -       
+U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST2/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.041   0.062   0.012  0.003  (55.560,67.030)    2.715      4    
+U0_SYS_CTRL_U0_CTRL_RX_RF_ADDR_REG_reg[2]/CK
+-     DFFRX1LVT       rise   0.000   0.062   0.012  -      (61.500,65.645)    7.325   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, max clock_path:
+==============================================================
+
+PathID    : 6
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_ALU_ALU_OUT_reg[0]/CK
+Delay     : 0.070
+
+--------------------------------------------------------------------------------------------------
+Name  Lib cell      Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                           (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -------------------------------------------------------------------------------
+REF_CLK
+-     -             rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT    rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+U0_CLK_GATE/Latch_Out_reg/Q
+-     TLATNXLLVT    rise   0.043   0.043   0.011  0.001  (68.700,89.965)    1.380      1    
+U0_CLK_GATE/g17__2398/A
+-     CLKAND2X3LVT  rise   0.000   0.043   0.011  -      (70.100,91.105)    2.540   -       
+U0_CLK_GATE/g17__2398/Y
+-     CLKAND2X3LVT  rise   0.027   0.070   0.022  0.010  (71.425,91.775)    1.995     17    
+U0_ALU_ALU_OUT_reg[0]/CK
+-     DFFRHQX1LVT   rise   0.000   0.070   0.022  -      (66.100,81.035)   16.065   -       
+--------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, min clock_path:
+=============================================================
+
+PathID    : 7
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_SYS_CTRL_U0_CTRL_RX_RF_ADDR_REG_reg[2]/CK
+Delay     : 0.062
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+REF_CLK
+-     -               rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+CTS_idc_buf_00084/A
+-     CLKBUFX6LVT     rise   0.000   0.000   0.004  -      (52.900,76.095)   58.220   -       
+CTS_idc_buf_00084/Y
+-     CLKBUFX6LVT     rise   0.020   0.020   0.014  0.010  (52.350,76.105)    0.560     11    
+U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST2/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.020   0.014  -      (52.900,66.975)    9.680   -       
+U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST2/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.042   0.062   0.013  0.003  (55.560,67.030)    2.715      4    
+U0_SYS_CTRL_U0_CTRL_RX_RF_ADDR_REG_reg[2]/CK
+-     DFFRX1LVT       rise   0.000   0.062   0.013  -      (61.500,65.645)    7.325   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, max clock_path:
+=============================================================
+
+PathID    : 8
+Path type : skew group REF_CLK/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_ALU_ALU_OUT_reg[0]/CK
+Delay     : 0.072
+
+--------------------------------------------------------------------------------------------------
+Name  Lib cell      Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                           (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -------------------------------------------------------------------------------
+REF_CLK
+-     -             rise   -       0.000   0.004  0.011  (0.000,70.775)   -            4    
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT    rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+U0_CLK_GATE/Latch_Out_reg/Q
+-     TLATNXLLVT    rise   0.043   0.044   0.012  0.001  (68.700,89.965)    1.380      1    
+U0_CLK_GATE/g17__2398/A
+-     CLKAND2X3LVT  rise   0.000   0.044   0.012  -      (70.100,91.105)    2.540   -       
+U0_CLK_GATE/g17__2398/Y
+-     CLKAND2X3LVT  rise   0.028   0.072   0.023  0.010  (71.425,91.775)    1.995     17    
+U0_ALU_ALU_OUT_reg[0]/CK
+-     DFFRHQX1LVT   rise   0.000   0.072   0.023  -      (66.100,81.035)   16.065   -       
+--------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, min clock_path:
+================================================================
+
+PathID    : 9
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_RX_U0_data_sampling_sampled_bit_reg/CK
+Delay     : 0.402
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+UART_CLK
+-     -            rise   -       0.000   0.004  0.004  (0.000,59.565)   -            2    
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT  rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT  rise   0.058   0.058   0.030  0.005  (22.160,59.180)    0.650      3    
+CTS_cdb_buf_00090/A
+-     BUFX2LVT     rise   0.000   0.058   0.030  -      (20.500,57.095)    3.745   -       
+CTS_cdb_buf_00090/Y
+-     BUFX2LVT     rise   0.061   0.119   0.019  0.001  (20.135,57.560)    0.830      1    
+CTS_ccl_a_buf_00011/A
+-     BUFX2LVT     rise   0.000   0.119   0.019  -      (21.500,67.355)   11.160   -       
+CTS_ccl_a_buf_00011/Y
+-     BUFX2LVT     rise   0.063   0.182   0.031  0.003  (21.135,67.820)    0.830      2    
+CTS_ccl_a_buf_00007/A
+-     BUFX2LVT     rise   0.000   0.182   0.031  -      (25.300,70.775)    7.120   -       
+CTS_ccl_a_buf_00007/Y
+-     BUFX2LVT     rise   0.070   0.252   0.033  0.003  (24.935,71.240)    0.830      3    
+CTS_cdb_buf_00100/A
+-     BUFX2LVT     rise   0.000   0.252   0.033  -      (46.100,70.775)   21.630   -       
+CTS_cdb_buf_00100/Y
+-     BUFX2LVT     rise   0.064   0.316   0.021  0.002  (45.735,71.240)    0.830      1    
+CTS_ccl_a_buf_00001/A
+-     BUFX2LVT     rise   0.000   0.316   0.021  -      (33.500,72.485)   13.480   -       
+CTS_ccl_a_buf_00001/Y
+-     BUFX2LVT     rise   0.086   0.402   0.070  0.009  (33.135,72.020)    0.830     15    
+U0_UART_U0_UART_RX_U0_data_sampling_sampled_bit_reg/CK
+-     DFFRX1LVT    rise   0.000   0.402   0.070  -      (30.300,62.225)   12.630   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, max clock_path:
+================================================================
+
+PathID    : 10
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+Delay     :  0.472
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT     rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT     rise   0.058   0.058   0.030  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT     rise   0.000   0.058   0.030  -      (36.300,86.165)   41.125   -       
+U0_ClkDiv/div_clk_reg/Q
+-     DFFRHQX1LVT     rise   0.173   0.231   0.044  0.003  (36.140,85.860)    0.465     2     
+U0_ClkDiv/g582__5107/A
+-     NAND2X4LVT      rise   0.000   0.231   0.044  -      (38.340,84.315)    3.745   -       
+U0_ClkDiv/g582__5107/Y
+-     NAND2X4LVT      fall   0.046   0.277   0.034  0.002  (38.495,84.495)    0.335     1     
+U0_ClkDiv/g578__4319/B0
+-     OAI21X4LVT      fall   0.000   0.277   0.034  -      (34.965,84.495)    3.530   -       
+U0_ClkDiv/g578__4319/Y
+-     OAI21X4LVT      rise   0.027   0.304   0.049  0.004  (35.060,84.135)    0.455     4     
+RC_CG_HIER_INST23/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.304   0.049  -      (39.900,93.385)   14.090   -       
+RC_CG_HIER_INST23/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.168   0.472   0.051  0.004  (42.560,93.330)    2.715     8     
+U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+-     DFFRHQX1LVT     rise   0.000   0.472   0.051  -      (38.300,96.425)    7.355   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, min clock_path:
+===============================================================
+
+PathID    : 11
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_RX_U0_data_sampling_sampled_bit_reg/CK
+Delay     :  0.404
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+UART_CLK
+-     -            rise   -       0.000   0.004  0.004  (0.000,59.565)   -            2    
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT  rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT  rise   0.058   0.058   0.030  0.005  (22.160,59.180)    0.650      3    
+CTS_cdb_buf_00090/A
+-     BUFX2LVT     rise   0.000   0.058   0.030  -      (20.500,57.095)    3.745   -       
+CTS_cdb_buf_00090/Y
+-     BUFX2LVT     rise   0.061   0.119   0.019  0.001  (20.135,57.560)    0.830      1    
+CTS_ccl_a_buf_00011/A
+-     BUFX2LVT     rise   0.000   0.119   0.019  -      (21.500,67.355)   11.160   -       
+CTS_ccl_a_buf_00011/Y
+-     BUFX2LVT     rise   0.063   0.183   0.031  0.003  (21.135,67.820)    0.830      2    
+CTS_ccl_a_buf_00007/A
+-     BUFX2LVT     rise   0.000   0.183   0.031  -      (25.300,70.775)    7.120   -       
+CTS_ccl_a_buf_00007/Y
+-     BUFX2LVT     rise   0.070   0.252   0.034  0.003  (24.935,71.240)    0.830      3    
+CTS_cdb_buf_00100/A
+-     BUFX2LVT     rise   0.000   0.252   0.034  -      (46.100,70.775)   21.630   -       
+CTS_cdb_buf_00100/Y
+-     BUFX2LVT     rise   0.064   0.317   0.022  0.002  (45.735,71.240)    0.830      1    
+CTS_ccl_a_buf_00001/A
+-     BUFX2LVT     rise   0.000   0.317   0.022  -      (33.500,72.485)   13.480   -       
+CTS_ccl_a_buf_00001/Y
+-     BUFX2LVT     rise   0.087   0.404   0.071  0.009  (33.135,72.020)    0.830     15    
+U0_UART_U0_UART_RX_U0_data_sampling_sampled_bit_reg/CK
+-     DFFRX1LVT    rise   0.000   0.404   0.071  -      (30.300,62.225)   12.630   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, max clock_path:
+===============================================================
+
+PathID    : 12
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+Delay     :  0.479
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT     rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT     rise   0.058   0.058   0.030  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT     rise   0.000   0.058   0.030  -      (36.300,86.165)   41.125   -       
+U0_ClkDiv/div_clk_reg/Q
+-     DFFRHQX1LVT     rise   0.174   0.232   0.046  0.003  (36.140,85.860)    0.465     2     
+U0_ClkDiv/g582__5107/A
+-     NAND2X4LVT      rise   0.000   0.232   0.046  -      (38.340,84.315)    3.745   -       
+U0_ClkDiv/g582__5107/Y
+-     NAND2X4LVT      fall   0.050   0.282   0.039  0.002  (38.495,84.495)    0.335     1     
+U0_ClkDiv/g578__4319/B0
+-     OAI21X4LVT      fall   0.000   0.282   0.039  -      (34.965,84.495)    3.530   -       
+U0_ClkDiv/g578__4319/Y
+-     OAI21X4LVT      rise   0.029   0.311   0.050  0.004  (35.060,84.135)    0.455     4     
+RC_CG_HIER_INST23/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.311   0.050  -      (39.900,93.385)   14.090   -       
+RC_CG_HIER_INST23/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.169   0.479   0.052  0.004  (42.560,93.330)    2.715     8     
+U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+-     DFFRHQX1LVT     rise   0.000   0.479   0.052  -      (38.300,96.425)    7.355   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, min clock_path:
+==============================================================
+
+PathID    : 13
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_RX_U0_edge_bit_counter_bit_count_reg[0]/CK
+Delay     :  0.118
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT     rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT     rise   0.020   0.020   0.011  0.005  (22.160,59.180)    0.650     3     
+CTS_cdb_buf_00090/A
+-     BUFX2LVT        rise   0.000   0.020   0.011  -      (20.500,57.095)    3.745   -       
+CTS_cdb_buf_00090/Y
+-     BUFX2LVT        rise   0.017   0.037   0.006  0.001  (20.135,57.560)    0.830     1     
+CTS_ccl_a_buf_00011/A
+-     BUFX2LVT        rise   0.000   0.037   0.006  -      (21.500,67.355)   11.160   -       
+CTS_ccl_a_buf_00011/Y
+-     BUFX2LVT        rise   0.019   0.057   0.011  0.003  (21.135,67.820)    0.830     2     
+CTS_ccl_a_buf_00007/A
+-     BUFX2LVT        rise   0.000   0.057   0.011  -      (25.300,70.775)    7.120   -       
+CTS_ccl_a_buf_00007/Y
+-     BUFX2LVT        rise   0.020   0.077   0.012  0.003  (24.935,71.240)    0.830     3     
+RC_CG_HIER_INST26/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.077   0.012  -      (19.900,70.395)    5.880   -       
+RC_CG_HIER_INST26/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.041   0.118   0.012  0.002  (22.560,70.450)    2.715     4     
+U0_UART_U0_UART_RX_U0_edge_bit_counter_bit_count_reg[0]/CK
+-     DFFRHQX1LVT     rise   0.000   0.118   0.012  -      (18.300,74.195)    8.005   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, max clock_path:
+==============================================================
+
+PathID    : 14
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+Delay     :  0.136
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT     rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT     rise   0.020   0.020   0.011  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT     rise   0.000   0.020   0.011  -      (36.300,86.165)   41.125   -       
+U0_ClkDiv/div_clk_reg/Q
+-     DFFRHQX1LVT     rise   0.050   0.070   0.018  0.003  (36.140,85.860)    0.465     2     
+U0_ClkDiv/g582__5107/A
+-     NAND2X4LVT      rise   0.000   0.070   0.018  -      (38.340,84.315)    3.745   -       
+U0_ClkDiv/g582__5107/Y
+-     NAND2X4LVT      fall   0.012   0.082   0.010  0.002  (38.495,84.495)    0.335     1     
+U0_ClkDiv/g578__4319/B0
+-     OAI21X4LVT      fall   0.000   0.082   0.010  -      (34.965,84.495)    3.530   -       
+U0_ClkDiv/g578__4319/Y
+-     OAI21X4LVT      rise   0.009   0.091   0.019  0.004  (35.060,84.135)    0.455     4     
+RC_CG_HIER_INST23/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.091   0.019  -      (39.900,93.385)   14.090   -       
+RC_CG_HIER_INST23/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.045   0.136   0.019  0.005  (42.560,93.330)    2.715     8     
+U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+-     DFFRHQX1LVT     rise   0.000   0.136   0.019  -      (38.300,96.425)    7.355   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, min clock_path:
+=============================================================
+
+PathID    : 15
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_RX_U0_edge_bit_counter_bit_count_reg[0]/CK
+Delay     :  0.118
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT     rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT     rise   0.020   0.020   0.011  0.005  (22.160,59.180)    0.650     3     
+CTS_cdb_buf_00090/A
+-     BUFX2LVT        rise   0.000   0.020   0.011  -      (20.500,57.095)    3.745   -       
+CTS_cdb_buf_00090/Y
+-     BUFX2LVT        rise   0.017   0.037   0.007  0.001  (20.135,57.560)    0.830     1     
+CTS_ccl_a_buf_00011/A
+-     BUFX2LVT        rise   0.000   0.037   0.007  -      (21.500,67.355)   11.160   -       
+CTS_ccl_a_buf_00011/Y
+-     BUFX2LVT        rise   0.019   0.057   0.011  0.003  (21.135,67.820)    0.830     2     
+CTS_ccl_a_buf_00007/A
+-     BUFX2LVT        rise   0.000   0.057   0.011  -      (25.300,70.775)    7.120   -       
+CTS_ccl_a_buf_00007/Y
+-     BUFX2LVT        rise   0.020   0.077   0.012  0.003  (24.935,71.240)    0.830     3     
+RC_CG_HIER_INST26/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.077   0.012  -      (19.900,70.395)    5.880   -       
+RC_CG_HIER_INST26/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.041   0.118   0.012  0.002  (22.560,70.450)    2.715     4     
+U0_UART_U0_UART_RX_U0_edge_bit_counter_bit_count_reg[0]/CK
+-     DFFRHQX1LVT     rise   0.000   0.118   0.012  -      (18.300,74.195)    8.005   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, max clock_path:
+=============================================================
+
+PathID    : 16
+Path type : skew group UART_CLK/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+Delay     :  0.140
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT     rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT     rise   0.020   0.020   0.011  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT     rise   0.000   0.020   0.011  -      (36.300,86.165)   41.125   -       
+U0_ClkDiv/div_clk_reg/Q
+-     DFFRHQX1LVT     rise   0.051   0.071   0.020  0.003  (36.140,85.860)    0.465     2     
+U0_ClkDiv/g582__5107/A
+-     NAND2X4LVT      rise   0.000   0.071   0.020  -      (38.340,84.315)    3.745   -       
+U0_ClkDiv/g582__5107/Y
+-     NAND2X4LVT      fall   0.013   0.085   0.012  0.002  (38.495,84.495)    0.335     1     
+U0_ClkDiv/g578__4319/B0
+-     OAI21X4LVT      fall   0.000   0.085   0.012  -      (34.965,84.495)    3.530   -       
+U0_ClkDiv/g578__4319/Y
+-     OAI21X4LVT      rise   0.009   0.094   0.019  0.004  (35.060,84.135)    0.455     4     
+RC_CG_HIER_INST23/RC_CGIC_INST/CK
+-     TLATNTSCAX2LVT  rise   0.000   0.094   0.019  -      (39.900,93.385)   14.090   -       
+RC_CG_HIER_INST23/RC_CGIC_INST/ECK
+-     TLATNTSCAX2LVT  rise   0.046   0.140   0.019  0.005  (42.560,93.330)    2.715     8     
+U0_UART_U0_UART_TX_U0_parity_calc_DATA_V_reg[3]/CK
+-     DFFRHQX1LVT     rise   0.000   0.140   0.019  -      (38.300,96.425)    7.355   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, min clock_path:
+================================================================
+
+PathID    : 17
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_CLK_GATE/Latch_Out_reg/GN
+Delay     :  0.000
+
+------------------------------------------------------------------------------------------------
+Name  Lib cell    Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                         (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -----------------------------------------------------------------------------
+REF_CLK
+-     -           rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT  rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, max clock_path:
+================================================================
+
+PathID    : 18
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+Delay     :  0.047
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+REF_CLK
+-     -            rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX3LVT  rise   0.000   0.000   0.004  -      (43.700,74.195)   47.120   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX3LVT  rise   0.047   0.047   0.020  0.002  (43.485,74.780)    0.800     4     
+U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+-     DFFRHQX1LVT  rise   0.000   0.047   0.020  -      (41.900,77.615)    4.420   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, min clock_path:
+===============================================================
+
+PathID    : 19
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_CLK_GATE/Latch_Out_reg/GN
+Delay     :  0.000
+
+------------------------------------------------------------------------------------------------
+Name  Lib cell    Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                         (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -----------------------------------------------------------------------------
+REF_CLK
+-     -           rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT  rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, max clock_path:
+===============================================================
+
+PathID    : 20
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+Delay     :  0.047
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+REF_CLK
+-     -            rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX3LVT  rise   0.000   0.000   0.004  -      (43.700,74.195)   47.120   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX3LVT  rise   0.047   0.047   0.020  0.002  (43.485,74.780)    0.800     4     
+U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+-     DFFRHQX1LVT  rise   0.000   0.047   0.020  -      (41.900,77.615)    4.420   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, min clock_path:
+==============================================================
+
+PathID    : 21
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_CLK_GATE/Latch_Out_reg/GN
+Delay     :  0.000
+
+------------------------------------------------------------------------------------------------
+Name  Lib cell    Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                         (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -----------------------------------------------------------------------------
+REF_CLK
+-     -           rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT  rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, max clock_path:
+==============================================================
+
+PathID    : 22
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+Delay     :  0.017
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+REF_CLK
+-     -            rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX3LVT  rise   0.000   0.000   0.004  -      (43.700,74.195)   47.120   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX3LVT  rise   0.017   0.017   0.007  0.002  (43.485,74.780)    0.800     4     
+U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+-     DFFRHQX1LVT  rise   0.000   0.017   0.007  -      (41.900,77.615)    4.420   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, min clock_path:
+=============================================================
+
+PathID    : 23
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_CLK_GATE/Latch_Out_reg/GN
+Delay     :  0.000
+
+------------------------------------------------------------------------------------------------
+Name  Lib cell    Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                         (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace -----------------------------------------------------------------------------
+REF_CLK
+-     -           rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+U0_CLK_GATE/Latch_Out_reg/GN
+-     TLATNXLLVT  rise   0.000   0.000   0.004  -      (67.700,89.585)   86.510   -       
+------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, max clock_path:
+=============================================================
+
+PathID    : 24
+Path type : skew group _clock_gen_REF_CLK_Latch_Out_reg/two_nano (path 1 of 1)
+Start     : REF_CLK
+End       : U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+Delay     :  0.017
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+REF_CLK
+-     -            rise   -       0.000   0.004  0.011  (0.000,70.775)   -           4     
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX3LVT  rise   0.000   0.000   0.004  -      (43.700,74.195)   47.120   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX3LVT  rise   0.017   0.017   0.008  0.002  (43.485,74.780)    0.800     4     
+U0_SYS_CTRL_U0_CTRL_RX_current_state_reg[0]/CK
+-     DFFRHQX1LVT  rise   0.000   0.017   0.008  -      (41.900,77.615)    4.420   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, min clock_path:
+================================================================
+
+PathID    : 25
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/div_clk_reg/CK
+Delay     :  0.058
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+UART_CLK
+-     -            rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT  rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT  rise   0.058   0.058   0.030  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT  rise   0.000   0.058   0.030  -      (36.300,86.165)   41.125   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.early, max clock_path:
+================================================================
+
+PathID    : 26
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/count_reg[1]/CK
+Delay     :  0.131
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/CK
+-     TLATNTSCAX3LVT  rise   0.000   0.000   0.004  -      (30.700,49.875)   40.390   -       
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/ECK
+-     TLATNTSCAX3LVT  rise   0.131   0.131   0.026  0.002  (33.930,50.060)    3.415     3     
+U0_ClkDiv/count_reg[1]/CK
+-     DFFRHQX1LVT     rise   0.000   0.131   0.026  -      (36.700,48.545)    4.285   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, min clock_path:
+===============================================================
+
+PathID    : 27
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/div_clk_reg/CK
+Delay     :  0.058
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+UART_CLK
+-     -            rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT  rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT  rise   0.058   0.058   0.030  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT  rise   0.000   0.058   0.030  -      (36.300,86.165)   41.125   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner slow_worst:setup.late, max clock_path:
+===============================================================
+
+PathID    : 28
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/count_reg[1]/CK
+Delay     :  0.131
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/CK
+-     TLATNTSCAX3LVT  rise   0.000   0.000   0.004  -      (30.700,49.875)   40.390   -       
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/ECK
+-     TLATNTSCAX3LVT  rise   0.131   0.131   0.026  0.002  (33.930,50.060)    3.415     3     
+U0_ClkDiv/count_reg[1]/CK
+-     DFFRHQX1LVT     rise   0.000   0.131   0.026  -      (36.700,48.545)    4.285   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, min clock_path:
+==============================================================
+
+PathID    : 29
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/div_clk_reg/CK
+Delay     :  0.020
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+UART_CLK
+-     -            rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT  rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT  rise   0.020   0.020   0.011  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT  rise   0.000   0.020   0.011  -      (36.300,86.165)   41.125   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.early, max clock_path:
+==============================================================
+
+PathID    : 30
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/count_reg[1]/CK
+Delay     :  0.039
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/CK
+-     TLATNTSCAX3LVT  rise   0.000   0.000   0.004  -      (30.700,49.875)   40.390   -       
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/ECK
+-     TLATNTSCAX3LVT  rise   0.039   0.039   0.009  0.002  (33.930,50.060)    3.415     3     
+U0_ClkDiv/count_reg[1]/CK
+-     DFFRHQX1LVT     rise   0.000   0.039   0.009  -      (36.700,48.545)    4.285   -       
+----------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, min clock_path:
+=============================================================
+
+PathID    : 31
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/div_clk_reg/CK
+Delay     :  0.020
+
+-------------------------------------------------------------------------------------------------
+Name  Lib cell     Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                          (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ------------------------------------------------------------------------------
+UART_CLK
+-     -            rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+CTS_cdb_buf_00089/A
+-     CLKBUFX4LVT  rise   0.000   0.000   0.004  -      (22.430,58.800)   23.195   -       
+CTS_cdb_buf_00089/Y
+-     CLKBUFX4LVT  rise   0.020   0.020   0.011  0.005  (22.160,59.180)    0.650     3     
+U0_ClkDiv/div_clk_reg/CK
+-     DFFRHQX1LVT  rise   0.000   0.020   0.011  -      (36.300,86.165)   41.125   -       
+-------------------------------------------------------------------------------------------------
+
+Timing for timing corner fast_best:hold.late, max clock_path:
+=============================================================
+
+PathID    : 32
+Path type : skew group _clock_gen_UART_CLK_div_clk_reg/two_nano (path 1 of 1)
+Start     : UART_CLK
+End       : U0_ClkDiv/count_reg[1]/CK
+Delay     :  0.039
+
+----------------------------------------------------------------------------------------------------
+Name  Lib cell        Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                             (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------------
+UART_CLK
+-     -               rise   -       0.000   0.004  0.004  (0.000,59.565)   -           2     
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/CK
+-     TLATNTSCAX3LVT  rise   0.000   0.000   0.004  -      (30.700,49.875)   40.390   -       
+U0_ClkDiv/RC_CG_HIER_INST3/RC_CGIC_INST/ECK
+-     TLATNTSCAX3LVT  rise   0.039   0.039   0.009  0.002  (33.930,50.060)    3.415     3     
+U0_ClkDiv/count_reg[1]/CK
+-     DFFRHQX1LVT     rise   0.000   0.039   0.009  -      (36.700,48.545)    4.285   -       
+----------------------------------------------------------------------------------------------------
+
+

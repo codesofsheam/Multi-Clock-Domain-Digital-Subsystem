@@ -1,0 +1,6 @@
+Begin checking placement ... (start mem=2991.9M, init mem=2991.7M)
+*info: Placed = 1157           (Fixed = 47)
+*info: Unplaced = 0           
+Placement Density:35.88%(3559/9918)
+Placement Density (including fixed std cells):35.88%(3559/9918)
+Finished checkPlace (total: cpu=0:00:00.1, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=2992.0M)

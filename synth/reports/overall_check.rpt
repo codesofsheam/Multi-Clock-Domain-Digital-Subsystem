@@ -1,0 +1,155 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'SYS_TOP'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'SYS_TOP'
+
+No empty modules in design 'SYS_TOP'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'SYS_TOP'
+
+No unloaded port in 'SYS_TOP'
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+No unloaded combinational element in 'SYS_TOP'
+
+ Assigns
+ ------- 
+Total number of assign statements in design 'SYS_TOP' : 0
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+No undriven combinational pin in 'SYS_TOP'
+
+No undriven sequential pin in 'SYS_TOP'
+
+The following hierarchical pin(s) in design 'SYS_TOP' are undriven
+hpin:SYS_TOP/U0_ClkDiv/i_clk_en 	 (fanout : 0)
+Total number of hierarchical undriven pins in design 'SYS_TOP' : 1
+
+No undriven port in 'SYS_TOP'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'SYS_TOP'
+
+No multidriven sequential pin in 'SYS_TOP'
+
+No multidriven hierarchical pin in 'SYS_TOP'
+
+No multidriven ports in 'SYS_TOP'
+
+No multidriven unloaded nets in 'SYS_TOP'
+
+  Constant Pin(s)
+  ----------------
+No constant combinational pin(s) in design 'SYS_TOP'
+
+design 'SYS_TOP' has the following constant input sequential pin(s)
+pin:SYS_TOP/U0_RST_SYNC_meta_flop_reg/D
+pin:SYS_TOP/U1_RST_SYNC_meta_flop_reg/D
+Total number of constant sequential pins in design 'SYS_TOP' : 2
+
+design 'SYS_TOP' has the following constant input hierarchical pin(s)
+hpin:SYS_TOP/RC_CG_HIER_INST21/test 	 (fanout : 1)
+hpin:SYS_TOP/RC_CG_HIER_INST22/test 	 (fanout : 1)
+hpin:SYS_TOP/RC_CG_HIER_INST23/test 	 (fanout : 1)
+hpin:SYS_TOP/RC_CG_HIER_INST24/test 	 (fanout : 1)
+hpin:SYS_TOP/RC_CG_HIER_INST25/test 	 (fanout : 1)
+hpin:SYS_TOP/RC_CG_HIER_INST26/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST4/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST5/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST6/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST7/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST8/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST9/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST10/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST11/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST12/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST13/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST14/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST15/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST16/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST17/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST18/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST19/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_RegFile_RC_CG_HIER_INST20/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST0/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST1/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_SYS_CTRL_U0_CTRL_RX_RC_CG_HIER_INST2/test 	 (fanout : 1)
+hpin:SYS_TOP/U0_ClkDiv/RC_CG_HIER_INST3/test 	 (fanout : 1)
+Total number of constant hierarchical pins in design 'SYS_TOP' : 27
+
+No constant connected ports in design 'SYS_TOP'
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'SYS_TOP'
+No preserved sequential instance(s) in design 'SYS_TOP'
+No preserved hierarchical instance(s) in design 'SYS_TOP'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'SYS_TOP'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+No logical only instance(s) in design 'SYS_TOP'
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+lib_cell:default_emulate_libset_max/physical_cells/FILL1LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL16LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL2LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL32LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL4LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL64LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL8LVT
+Total number cell(s) with only physical (LEF) Info : 7
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                             0
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)                0
+Assigns                                      0
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         0
+Undriven hierarchical pin(s)                 1
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             0
+Constant Leaf Pin(s)                         2
+Constant hierarchical Pin(s)                27
+Preserved leaf instance(s)                   0
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell         7
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                     0
+
+  Done Checking the design.
