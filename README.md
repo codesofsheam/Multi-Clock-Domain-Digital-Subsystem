@@ -1,3 +1,3 @@
 ﻿# Multi-Clock-Domain-Digital-Subsystem
 
-![full](media/floorlan.png)
+![full](media/floorplan.png)
